@@ -21,4 +21,5 @@ jobs:
       - name: Lint JS with jshint
         run: |
           npm install -g jshint
+          echo '{"esversion": 8, "asi": true, "node": true}' > .jshintrc
           jshint server/database/app.js
